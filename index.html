@@ -325,6 +325,7 @@ const LINKS = {
       number: "02",
       region: "유후인",
       name: "오야도 가이카테이",
+      aliases: ["카이카테이", "오야도 카이카테이", "開花亭", "Oyado Kaikatei"],
       sub: "유후인 · 프라이빗 노천탕",
       buttons: [
         {
@@ -387,7 +388,7 @@ function matchesStay(s, raw){
   const q = norm(raw);
   if (!q) return true;
   const num = stayNum(s);
-  const hay = norm([`#${num}`, num, s.name, s.region, s.sub].filter(Boolean).join(' '));
+  const hay = norm([`#${num}`, num, s.name, s.region, s.sub, ...(s.aliases || [])].filter(Boolean).join(' '));
   return q.split(/\s+/).every(tok => {
     // "#01", "01", "1" 모두 같은 번호(#01)로 매칭
     if (/^#?\d+$/.test(tok) && parseInt(tok.replace(/^#/, ''), 10) === parseInt(num, 10)) return true;
