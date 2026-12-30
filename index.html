@@ -3,294 +3,180 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>guseok_stay · 일본 여행 링크</title>
-<meta name="description" content="일본 여행 eSIM과 유후인 프라이빗 노천탕 숙소 — @guseok_stay가 고른 제휴 링크를 한곳에 모았어요.">
-<meta name="theme-color" content="#eaf5fb">
+<title>guseok_stay · 일본 숙소 아카이브</title>
+<meta name="description" content="유후인·삿포로·후쿠오카·교토의 료칸과 온천 숙소 — @guseok_stay가 고른 일본 숙소 아카이브.">
+<meta name="theme-color" content="#ffffff">
 <meta name="robots" content="index,follow">
 
-<!-- Open Graph / link preview -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="guseok_stay">
-<meta property="og:title" content="guseok_stay · 일본 여행 링크">
-<meta property="og:description" content="일본 여행 eSIM과 유후인 프라이빗 노천탕 숙소 — @guseok_stay가 고른 제휴 링크를 한곳에 모았어요.">
-<meta property="og:url" content="https://yukino-89.github.io/guseok-stay/">
+<meta property="og:title" content="guseok_stay · 일본 숙소 아카이브">
+<meta property="og:description" content="유후인·삿포로·후쿠오카·교토의 료칸과 온천 숙소 — @guseok_stay가 고른 일본 숙소 아카이브.">
 <meta property="og:locale" content="ko_KR">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="guseok_stay · 일본 여행 링크">
-<meta name="twitter:description" content="일본 여행 eSIM과 유후인 프라이빗 노천탕 숙소 링크 모음">
 
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable.min.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2379bfe3'/%3E%3Cpath d='M14 38c8-10 18-14 36-14-8 5-13 11-16 20-5-5-11-7-20-6z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23111213'/%3E%3Cg fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round'%3E%3Cpath d='M24 28c-3-4-3-8 0-12M32 28c-3-4-3-8 0-12M40 28c-3-4-3-8 0-12'/%3E%3Cpath d='M16 36h32c0 9-7 14-16 14s-16-5-16-14z'/%3E%3C/g%3E%3C/svg%3E">
 
 <style>
   :root{
-    --ivory:#fbf8f2;
-    --sky-50:#eef7fc;
-    --sky-100:#dceef9;
-    --sky-300:#9ad0ec;
-    --sky-500:#4fa3d4;
-    --sky-600:#3686b6;
-    --sky-700:#2a6c95;
-    --slate-900:#22333f;
-    --slate-700:#3f5462;
-    --slate-500:#687c8a;
-    --line:#dbe7ee;
-    --card:#ffffff;
-    --radius:20px;
-    --shadow:0 10px 28px -14px rgba(42,108,149,.28), 0 2px 6px rgba(42,108,149,.06);
+    --bg:#ffffff;
+    --ink:#111213;
+    --ink-2:#5a5d63;
+    --ink-3:#9a9da3;
+    --line:#eef0f2;
+    --tile:#f6f4ef;
+    --tile-ink:#c2bbac;
+    --chip:#f3f4f6;
+    --radius:22px;
+    --shadow:0 16px 36px -24px rgba(17,20,26,.34), 0 3px 12px -4px rgba(17,20,26,.06);
+    --shadow-sm:0 8px 22px -16px rgba(17,20,26,.30);
+    --sans:"Pretendard Variable","Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
   }
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html,body{margin:0;padding:0}
   body{
-    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
-    color:var(--slate-900);
-    background:
-      radial-gradient(120% 55% at 100% 0%, #d8eefb 0%, rgba(216,238,251,0) 60%),
-      radial-gradient(90% 45% at 0% 12%, #fdf1e3 0%, rgba(253,241,227,0) 65%),
-      linear-gradient(180deg, var(--ivory) 0%, #f4f8fb 46%, #e8f3fa 100%);
-    min-height:100vh;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:var(--sans);
+    font-size:14px;
+    line-height:1.55;
+    letter-spacing:-.015em;
     -webkit-font-smoothing:antialiased;
     word-break:keep-all;
     overflow-wrap:anywhere;
+    font-variant-numeric:tabular-nums;
+    min-height:100vh;
   }
-  .wrap{
-    max-width:460px;
-    margin:0 auto;
-    padding:24px 18px calc(28px + env(safe-area-inset-bottom));
-  }
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3,p{margin:0;padding:0}
 
-  /* ---------- Header ---------- */
-  header{text-align:center;padding:6px 4px 20px}
-  .topline{
-    display:flex;align-items:center;justify-content:center;gap:8px;
-    margin-bottom:10px;
-  }
-  .handle{
-    font-size:12px;font-weight:700;letter-spacing:.16em;
-    color:var(--sky-700);text-transform:uppercase;
-  }
-  .ad-badge{
-    display:inline-flex;align-items:center;
-    font-size:11px;font-weight:600;letter-spacing:.02em;
-    color:var(--slate-500);
-    background:rgba(255,255,255,.72);
-    border:1px solid var(--line);
-    border-radius:999px;
-    padding:3px 10px;
-    line-height:1.4;
-  }
-  h1{
-    margin:0;
-    font-size:22px;line-height:1.35;font-weight:800;letter-spacing:-.02em;
-    color:var(--slate-900);
-  }
+  .page{max-width:430px;margin:0 auto;padding:0 16px calc(36px + env(safe-area-inset-bottom))}
 
-  /* ---------- Section label ---------- */
-  .sec-label{
-    display:flex;align-items:center;gap:7px;
-    margin:22px 4px 9px;
-  }
-  .sec-label .dot{width:6px;height:6px;border-radius:50%;background:var(--sky-500);flex:none}
-  .sec-label h2{
-    margin:0;font-size:12px;font-weight:700;letter-spacing:.08em;
-    color:var(--sky-700);
-  }
+  /* ---------- Hero / profile ---------- */
+  header.hero{padding:26px 2px 4px;text-align:center}
+  .hero-badge{display:inline-flex;align-items:center;gap:5px;margin-bottom:16px;padding:4px 10px;border-radius:999px;background:#f4f5f7;font-size:10.5px;font-weight:600;letter-spacing:.01em;color:#84878d}
+  .hero-badge i{width:5px;height:5px;border-radius:50%;background:#111213;display:inline-block}
+  .avatar{width:74px;height:74px;margin:0 auto 14px;border-radius:50%;background:var(--tile);color:#a59c8b;display:flex;align-items:center;justify-content:center}
+  .avatar svg{width:38px;height:38px;display:block}
+  h1{font-size:21px;font-weight:800;letter-spacing:-.02em;line-height:1.25}
+  .lede{margin:8px auto 0;max-width:310px;font-size:12.5px;line-height:1.6;color:var(--ink-2)}
+  .notice{margin:18px 0 0;padding:11px 13px;border-radius:14px;background:#f7f8f9;text-align:left}
+  .notice .ad{display:inline-block;margin-right:5px;padding:1px 6px;border-radius:5px;background:#111213;color:#fff;font-size:9.5px;font-weight:800;letter-spacing:.06em;vertical-align:1px}
+  .notice p{font-size:11px;line-height:1.65;color:#6d7078;font-weight:500}
+  .notice p.ai-note{margin-top:3px;font-size:10.5px;color:#8a8d94}
 
-  /* ---------- Cards ---------- */
-  .card{
-    background:var(--card);
-    border:1px solid rgba(219,231,238,.9);
-    border-radius:var(--radius);
-    box-shadow:var(--shadow);
-    padding:16px;
-    margin-bottom:12px;
-    position:relative;
-    overflow:hidden;
-  }
-  .card::before{
-    content:"";position:absolute;inset:0 0 auto 0;height:3px;
-    background:linear-gradient(90deg,var(--sky-300),var(--sky-500),#f3c99b);
-    opacity:.9;
-  }
+  /* ---------- eSIM featured ---------- */
+  .esim{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:18px;padding:13px 14px 13px 16px;border-radius:18px;background:#f6f6f4}
+  .esim .t{min-width:0}
+  .esim h2{font-size:13.5px;font-weight:800;letter-spacing:-.01em;line-height:1.35}
+  .esim p{margin-top:2px;font-size:11.5px;color:var(--ink-2);font-weight:500}
+  .esim a.go{flex:none;display:inline-flex;align-items:center;gap:4px;padding:9px 13px;border-radius:999px;background:#111213;color:#fff;font-size:12px;font-weight:700;letter-spacing:-.01em}
+  .esim a.go svg{width:12px;height:12px;display:block}
 
-  /* ---------- eSIM one-line card ---------- */
-  .card.esim{
-    display:flex;align-items:center;justify-content:space-between;
-    gap:12px;flex-wrap:wrap;
-  }
-  .esim h2{margin:0;font-size:15.5px;font-weight:800;letter-spacing:-.01em;color:var(--slate-900)}
-  .esim p{margin:3px 0 0;font-size:12.5px;font-weight:500;color:var(--slate-500)}
-  .esim .go{
-    flex:none;display:inline-flex;align-items:center;gap:5px;
-    text-decoration:none;white-space:nowrap;
-    font-size:13px;font-weight:800;letter-spacing:-.01em;
-    color:#fff;border-radius:12px;padding:10px 13px;
-    background:linear-gradient(135deg,#5cb1de 0%, #3686b6 100%);
-    box-shadow:0 8px 18px -10px rgba(54,134,182,.65);
-    transition:transform .12s ease;
-  }
-  .esim .go:active{transform:scale(.97)}
-  .esim .go:focus-visible{outline:3px solid rgba(79,163,212,.45);outline-offset:2px}
-  .esim .go svg{width:12px;height:12px;display:block}
+  /* ---------- Sticky filter bar ---------- */
+  .filterbar{position:sticky;top:0;z-index:20;margin:0 -16px;padding:10px 16px 10px;background:rgba(255,255,255,.95);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;padding:1px 0}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{flex:0 0 auto;font:inherit;font-size:12.5px;font-weight:600;letter-spacing:-.01em;color:#7c7f86;background:#f4f5f6;border:0;border-radius:999px;padding:8px 13px;cursor:pointer;white-space:nowrap;transition:background .15s ease,color .15s ease}
+  .tab[aria-pressed="true"]{background:#111213;color:#fff}
+  .tab:focus-visible,.clear:focus-visible,.esim a.go:focus-visible,.empty button:focus-visible,a.btn:focus-visible,footer .insta:focus-visible{outline:2.5px solid rgba(17,18,19,.45);outline-offset:2px}
+  .search:focus-within{background:#f2f3f5;box-shadow:0 0 0 2px rgba(17,18,19,.16)}
+  .search{position:relative;display:flex;align-items:center;height:44px;margin-top:8px;padding:0 6px 0 12px;border-radius:14px;background:#f6f7f8}
+  .search .ico{flex:none;width:17px;height:17px;color:#9a9da3;display:flex}
+  .search .ico svg{width:17px;height:17px;display:block}
+  .search input{flex:1;min-width:0;height:100%;border:0;outline:0;box-shadow:none;background:transparent;font:inherit;font-size:13.5px;font-weight:500;color:var(--ink);padding:0 8px;letter-spacing:-.01em}
+  .search input::placeholder{color:#a7aab0;font-weight:500}
+  .search input::-webkit-search-cancel-button{-webkit-appearance:none}
+  .clear{flex:none;width:22px;height:22px;border:0;border-radius:50%;background:#e2e4e7;color:#5c5f66;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+  .clear svg{width:10px;height:10px;display:block}
+  .clear[hidden]{display:none}
 
-  /* ---------- Search ---------- */
-  .search-field{
-    display:flex;align-items:center;
-    background:rgba(255,255,255,.92);
-    border:1.5px solid var(--line);
-    border-radius:14px;
-    margin-bottom:12px;
-    box-shadow:0 8px 20px -16px rgba(42,108,149,.45);
-    transition:border-color .15s ease, box-shadow .15s ease, background-color .15s ease;
-  }
-  .search-field:focus-within{
-    border-color:var(--sky-300);background:#fff;
-    box-shadow:0 0 0 4px rgba(154,208,236,.24);
-  }
-  .search-field .ico{
-    flex:none;width:17px;height:17px;margin:0 8px 0 13px;
-    color:var(--sky-600);
-  }
-  .search-field .ico svg{width:17px;height:17px;display:block}
-  .search-field input{
-    flex:1;min-width:0;border:0;outline:0;background:transparent;
-    font:inherit;font-size:14px;font-weight:500;color:var(--slate-900);
-    padding:13px 4px 13px 0;
-    -webkit-appearance:none;appearance:none;
-  }
-  .search-field input::placeholder{color:#90a4b2;font-weight:400;font-size:13px}
-  .search-field input::-webkit-search-cancel-button,
-  .search-field input::-webkit-search-decoration{-webkit-appearance:none;appearance:none}
-  .clear-btn{
-    flex:none;width:26px;height:26px;margin-right:9px;
-    border:0;border-radius:50%;cursor:pointer;
-    display:flex;align-items:center;justify-content:center;
-    background:var(--sky-100);color:var(--sky-700);
-    transition:background-color .12s ease;
-  }
-  .clear-btn svg{width:12px;height:12px;display:block}
-  .clear-btn:hover{background:var(--sky-300)}
-  .clear-btn:focus-visible{outline:3px solid rgba(79,163,212,.45);outline-offset:2px}
-  .clear-btn[hidden]{display:none}
+  /* ---------- List head ---------- */
+  .list-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:20px 4px 10px}
+  .list-title{font-size:14.5px;font-weight:800;letter-spacing:-.015em}
+  .list-count{font-size:11.5px;font-weight:600;color:var(--ink-3);letter-spacing:0}
 
   /* ---------- Stay card ---------- */
-  .stay-card{padding:18px 16px 16px}
-  .stay-title{
-    margin:0;font-size:18px;line-height:1.35;font-weight:800;letter-spacing:-.01em;
-    color:var(--slate-900);
-  }
-  .stay-title .num{color:var(--sky-600);margin-right:5px}
-  .stay-sub{margin:4px 0 0;font-size:13px;line-height:1.5;color:var(--slate-500);font-weight:500}
+  #stays-list{display:flex;flex-direction:column;gap:12px}
+  .stay{background:#fff;border-radius:var(--radius);padding:14px 14px 14px;box-shadow:var(--shadow)}
+  .stay-top{display:flex;gap:13px}
+  .thumb{position:relative;flex:0 0 auto;width:92px;height:92px;border-radius:15px;background:var(--tile);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;overflow:hidden}
+  .thumb svg{width:24px;height:24px;color:var(--tile-ink);display:block}
+  .thumb .cap{font-size:8.5px;font-weight:600;letter-spacing:-.02em;color:#b4ad9f}
+  .thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#e9e6df;padding:0}
+  .thumb .ai-badge{position:absolute;right:4px;bottom:4px;z-index:1;padding:1px 4px;border-radius:4px;background:rgba(17,18,19,.62);color:#fff;font-size:8px;font-weight:800;letter-spacing:.05em;line-height:1.35;pointer-events:none}
+  .stay-info{flex:1;min-width:0}
+  .stay-meta{display:flex;align-items:center;gap:5px;font-size:11px;font-weight:600;color:var(--ink-3);letter-spacing:0;line-height:1.3}
+  .stay-meta .num{color:var(--ink);font-weight:800;letter-spacing:.01em}
+  .stay-meta .dot{width:2px;height:2px;border-radius:50%;background:#c6c8cc;display:inline-block}
+  .stay-name{margin-top:4px;font-size:15.5px;font-weight:800;letter-spacing:-.025em;line-height:1.36}
+  .stay-sub{margin-top:3px;font-size:11.5px;font-weight:500;color:var(--ink-2);line-height:1.5}
+  .tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px;min-height:0}
+  .tag{padding:2.5px 6px;border-radius:6px;background:var(--chip);font-size:10px;font-weight:600;color:#63666d;line-height:1.4;letter-spacing:-.01em}
+  .stay-price{display:flex;align-items:baseline;flex-wrap:wrap;gap:5px;margin-top:8px}
+  .price{font-size:13.5px;font-weight:800;letter-spacing:-.015em;line-height:1.3}
+  .rating{font-size:10.5px;font-weight:600;color:var(--ink-3);letter-spacing:0}
 
   /* ---------- Buttons ---------- */
-  .btns{display:flex;flex-direction:column;gap:9px;margin-top:14px}
-  a.btn{
-    display:flex;align-items:center;justify-content:space-between;gap:10px;
-    text-decoration:none;border-radius:14px;padding:12px 14px;
-    transition:transform .12s ease;
-  }
-  a.btn:active{transform:scale(.98)}
-  a.btn:focus-visible{outline:3px solid rgba(79,163,212,.45);outline-offset:2px}
-  .btn .txt{min-width:0}
-  .btn .label{display:block;font-size:14.5px;font-weight:800;letter-spacing:-.01em;line-height:1.35}
-  .btn .meta{display:block;margin-top:2px;font-size:12px;font-weight:500;line-height:1.45;opacity:.9}
-  .btn .arrow{
-    flex:none;width:26px;height:26px;border-radius:50%;
-    display:flex;align-items:center;justify-content:center;
-  }
-  .btn .arrow svg{width:13px;height:13px;display:block}
-  a.btn.primary{
-    color:#fff;
-    background:linear-gradient(135deg,#5cb1de 0%, #3686b6 100%);
-    box-shadow:0 8px 18px -8px rgba(54,134,182,.65);
-  }
-  a.btn.primary .arrow{background:rgba(255,255,255,.22)}
-  a.btn.primary .meta{color:rgba(255,255,255,.92)}
-  a.btn.secondary{
-    color:var(--sky-700);
-    background:#f3fafd;
-    border:1.5px solid var(--sky-300);
-  }
-  a.btn.secondary .arrow{background:rgba(79,163,212,.14)}
-  a.btn.secondary .meta{color:var(--slate-500)}
+  .actions{display:flex;flex-direction:column;gap:8px;margin-top:13px}
+  a.btn{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 12px 11px 14px;border-radius:14px;transition:transform .1s ease}
+  a.btn:active{transform:scale(.985)}
+  a.btn .txt{min-width:0}
+  a.btn .label{display:block;font-size:13.5px;font-weight:800;letter-spacing:-.015em;line-height:1.35}
+  a.btn .meta{display:block;margin-top:1px;font-size:10.5px;font-weight:500;letter-spacing:0;line-height:1.45;opacity:.72}
+  a.btn .arrow{flex:none;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+  a.btn .arrow svg{width:12px;height:12px;display:block}
+  a.btn.primary{background:#111213;color:#fff}
+  a.btn.primary .arrow{background:rgba(255,255,255,.16)}
+  a.btn.secondary{background:#f5f6f7;color:#1a1b1d}
+  a.btn.secondary .arrow{background:#e5e7ea}
 
   /* ---------- Empty state ---------- */
-  .empty{
-    text-align:center;padding:26px 16px 24px;margin-bottom:12px;
-    background:rgba(255,255,255,.7);
-    border:1.5px dashed var(--sky-300);
-    border-radius:var(--radius);
-  }
+  .empty{margin-top:6px;padding:38px 16px;border-radius:var(--radius);background:#fafaf9;text-align:center}
   .empty[hidden]{display:none}
-  .empty p{margin:0;font-size:14px;font-weight:600;color:var(--slate-500)}
-  .empty .reset{
-    margin-top:12px;border:1px solid var(--sky-100);cursor:pointer;
-    font:inherit;font-size:13px;font-weight:800;color:var(--sky-700);
-    background:var(--sky-50);border-radius:999px;padding:8px 16px;
-  }
-  .empty .reset:active{transform:scale(.97)}
-  .empty .reset:focus-visible{outline:3px solid rgba(79,163,212,.45);outline-offset:2px}
+  .empty p{font-size:13px;font-weight:600;color:var(--ink-2)}
+  .empty .reset{margin-top:12px;border:0;border-radius:999px;background:#111213;color:#fff;font:inherit;font-size:12px;font-weight:700;padding:9px 16px;cursor:pointer}
 
   /* ---------- Footer ---------- */
-  footer{
-    margin-top:24px;padding-top:14px;
-    border-top:1px dashed var(--line);
-    text-align:center;
-  }
-  footer .insta{
-    display:inline-block;font-size:12.5px;font-weight:700;color:var(--sky-700);
-    text-decoration:none;margin-bottom:8px;
-  }
-  footer .insta:hover{text-decoration:underline}
-  footer p{margin:0;font-size:11px;line-height:1.65;color:var(--slate-500)}
+  footer{margin-top:28px;padding-top:16px;border-top:1px solid var(--line);text-align:center}
+  footer .insta{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:-.01em;color:var(--ink)}
+  footer p{margin:9px auto 0;max-width:330px;font-size:10.5px;line-height:1.7;color:var(--ink-3);font-weight:500}
 
-  @media (prefers-reduced-motion:reduce){
-    a.btn,.esim .go{transition:none}
-  }
+  @media (prefers-reduced-motion:reduce){a.btn,.tab{transition:none}}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <div class="topline">
-      <span class="handle">GUSEOK_STAY</span>
-      <span class="ad-badge">#광고 · 제휴 링크</span>
+<div class="page">
+  <header class="hero">
+    <span class="hero-badge"><i></i>#광고 · 제휴 링크</span>
+    <div class="avatar" aria-hidden="true">
+      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M18 20c-2.4-3-2.4-6.4 0-9.4M24 20c-2.4-3-2.4-6.4 0-9.4M30 20c-2.4-3-2.4-6.4 0-9.4"/>
+        <path d="M10 25h28c0 7.2-6.3 12-14 12s-14-4.8-14-12z"/>
+      </svg>
     </div>
-    <h1>일본 여행 링크</h1>
+    <h1>@guseok_stay</h1>
+    <p class="lede">유후인·삿포로·후쿠오카·교토의 료칸과 온천 숙소를 구석구석 골라 담았어요</p>
+    <div class="notice">
+      <p><span class="ad">AD</span>이 페이지의 제휴 링크는 마이리얼트립 마케팅 파트너 활동의 일환으로, 예약·구매 시 일정액의 수수료를 제공받습니다.</p>
+      <p class="ai-note">썸네일은 AI 연출 이미지 · 실제 숙소 사진 아님 (예약 페이지에서 확인)</p>
+    </div>
   </header>
 
   <main id="app"></main>
 
   <footer>
     <a class="insta" href="https://www.instagram.com/guseok_stay/" target="_blank" rel="noopener noreferrer">@guseok_stay 인스타그램</a>
-    <p>이 페이지의 제휴 링크는 마이리얼트립 마케팅 파트너 활동의 일환으로, 예약·구매 시 일정액의 수수료를 제공받습니다.</p>
+    <p>이 페이지의 제휴 링크는 마이리얼트립 마케팅 파트너 활동의 일환으로, 예약·구매 시 일정액의 수수료를 제공받습니다.<br>썸네일은 AI 연출 이미지 · 실제 숙소 사진 아님 (예약 페이지에서 확인)</p>
   </footer>
 </div>
 
 <script>
-/* ------------------------------------------------------------------
-   LINKS — 새 숙소를 추가하려면 stays 배열에 항목 하나만 더 넣으면 돼요.
-   숙소 항목: { id, number, region, name, sub, buttons:[{label, meta, href, style}] }
-     · id     : 중복 없는 고유 문자열 (예: "kyoto-02")
-     · number : 두 자리 번호 ("02" → 카드에 #02, 검색에서 2·02·#02 모두 매칭)
-     · region : 지역명 (검색에 사용, 예: "교토")
-     · name   : 한글 숙소명
-     · sub    : 한 줄 부제 (예: "유후인 · 프라이빗 노천탕")
-     · buttons: 제휴 링크 버튼 (style: "primary" | "secondary")
-
-   ▼ 숙소 #02 추가 예시 — 이 블록을 복사해 값만 바꾸면 돼요.
-   {
-     id: "kyoto-02",
-     number: "02",
-     region: "교토",
-     name: "숙소 이름",
-     sub: "교토 · 프라이빗 온천",
-     buttons: [
-       { label: "예약 보기", meta: "후기 0 · ★4.8 · 30만 원대", href: "https://myrealt.rip/제휴링크", style: "primary" },
-       { label: "최저가 보기", meta: "후기 0 · ★4.8 · 28만 원대", href: "https://myrealt.rip/제휴링크", style: "secondary" }
-     ]
-   }
-------------------------------------------------------------------- */
+/* ==================================================================
+   LINKS — 기존 페이지(yukino-89.github.io/guseok-stay)의 데이터를 그대로 옮겼습니다.
+   값(숙소명·번호·지역·부제·버튼 라벨/메타/링크)은 수정하지 않았습니다.
+   썸네일은 AI 연출 이미지(실제 숙소 사진 아님, thumbs/stay-01~19.jpg)입니다 — 각 카드 모서리에 AI 배지와 상·하단 안내 문구를 표시합니다.
+================================================================== */
 const LINKS = {
   eSIM: {
     name: "마이심 일본 eSIM",
@@ -611,28 +497,65 @@ const LINKS = {
   ]
 };
 
-/* ---------- tiny inline icons (no external assets) ---------- */
+/* 썸네일: AI 연출 이미지(실제 숙소 사진 아님) — 400×400 JPEG, 각 카드 모서리에 AI 배지 표시 */
+const IMAGES = {
+  "01": "thumbs/stay-01.jpg", "02": "thumbs/stay-02.jpg", "03": "thumbs/stay-03.jpg", "04": "thumbs/stay-04.jpg", "05": "thumbs/stay-05.jpg",
+  "06": "thumbs/stay-06.jpg", "07": "thumbs/stay-07.jpg", "08": "thumbs/stay-08.jpg", "09": "thumbs/stay-09.jpg", "10": "thumbs/stay-10.jpg",
+  "11": "thumbs/stay-11.jpg", "12": "thumbs/stay-12.jpg", "13": "thumbs/stay-13.jpg", "14": "thumbs/stay-14.jpg", "15": "thumbs/stay-15.jpg",
+  "16": "thumbs/stay-16.jpg", "17": "thumbs/stay-17.jpg", "18": "thumbs/stay-18.jpg", "19": "thumbs/stay-19.jpg"
+};
+
 const ICONS = {
   arrow: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>',
   search: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.2-3.2"/></svg>',
-  close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>'
+  close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+  onsen: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M18 20c-2.4-3-2.4-6.4 0-9.4M24 20c-2.4-3-2.4-6.4 0-9.4M30 20c-2.4-3-2.4-6.4 0-9.4"/><path d="M10 25h28c0 7.2-6.3 12-14 12s-14-4.8-14-12z"/></svg>'
 };
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const EXT = 'target="_blank" rel="noopener noreferrer sponsored"';
-
-function stayNum(s){ return String(s.number ?? '').replace(/^#/, '').padStart(2, '0'); }
 const norm = v => String(v ?? '').normalize('NFC').toLowerCase().trim();
+const stayNum = s => String(s.number ?? '').replace(/^#/, '').padStart(2, '0');
 
-function eSimCard(e){
-  return `
-    <article class="card esim">
-      <div>
-        <h2>${esc(e.name)}</h2>
-        <p>${esc(e.sub)}</p>
-      </div>
-      <a class="go" href="${esc(e.href)}" ${EXT}>${esc(e.label)}${ICONS.arrow}</a>
-    </article>`;
+/* ---------- 파생 정보(기존 데이터를 바꾸지 않고 표시용으로만 파싱) ---------- */
+function parseMeta(meta){
+  const m = String(meta || '');
+  const rating = (m.match(/★\s*([\d.]+)/) || [])[1] || '';
+  const reviews = (m.match(/후기\s*(\d+)/) || [])[1] || '';
+  const price = (m.match(/([\d,]+\s*만\s*원대)/) || [])[1] || '';
+  return { rating, reviews, price };
+}
+function subArea(s){
+  const parts = String(s.sub || '').split('·').map(x => x.trim()).filter(Boolean);
+  return parts[0] || s.region || '';
+}
+function subTags(s){
+  const parts = String(s.sub || '').split('·').map(x => x.trim()).filter(Boolean);
+  const rest = parts.slice(1).join(' ');
+  return rest.split(/,\s+/).map(x => x.trim()).filter(Boolean).slice(0, 3);
+}
+
+/* ---------- 필터/검색 ---------- */
+function matchesStay(s, raw){
+  const q = norm(raw);
+  if (!q) return true;
+  const num = stayNum(s);
+  const hay = norm([`#${num}`, num, s.name, s.region, s.sub, ...(s.aliases || [])].filter(Boolean).join(' '));
+  return q.split(/\s+/).every(tok => {
+    if (/^#?\d+$/.test(tok) && parseInt(tok.replace(/^#/, ''), 10) === parseInt(num, 10)) return true;
+    const t = tok.replace(/^#/, '');
+    return hay.includes(tok) || hay.includes(t);
+  });
+}
+
+/* ---------- 렌더 ---------- */
+function thumbHTML(s){
+  const num = stayNum(s);
+  const img = (IMAGES[num] || '').trim();
+  if (img) {
+    return `<div class="thumb"><img src="${esc(img)}" alt="${esc(s.name)} AI 연출 이미지" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="ai-badge" aria-hidden="true">AI</span></div>`;
+  }
+  return `<div class="thumb" aria-hidden="true">${ICONS.onsen}<span class="cap">사진 준비 중</span></div>`;
 }
 
 function btnHTML(b){
@@ -648,36 +571,60 @@ function btnHTML(b){
 
 function stayCard(s){
   const num = stayNum(s);
+  const primary = (s.buttons || [])[0] || {};
+  const p = parseMeta(primary.meta);
+  const tags = subTags(s);
+  const area = subArea(s);
+  const placeTxt = (area && area !== s.region) ? `${s.region || ''} · ${area}` : (s.region || '');
+  const ratingTxt = p.rating
+    ? `★ ${p.rating}${p.reviews ? ` · 후기 ${p.reviews}` : ''}`
+    : (p.reviews ? `후기 ${p.reviews}` : '');
   return `
-    <article class="card stay-card" data-stay="${esc(s.id || num)}">
-      <h2 class="stay-title"><span class="num">#${esc(num)}</span>${esc(s.name)}</h2>
-      ${s.sub ? `<p class="stay-sub">${esc(s.sub)}</p>` : ''}
-      <div class="btns">${(s.buttons || []).map(btnHTML).join('')}</div>
+    <article class="stay" data-stay="${esc(s.id || num)}" data-num="${esc(num)}" data-region="${esc(s.region || '')}" data-sub="${esc(s.sub || '')}">
+      <div class="stay-top">
+        ${thumbHTML(s)}
+        <div class="stay-info">
+          <p class="stay-meta"><span class="num">#${esc(num)}</span><span class="dot" aria-hidden="true"></span><span class="reg">${esc(placeTxt)}</span></p>
+          <h3 class="stay-name">${esc(s.name)}</h3>
+          ${tags.length ? `<div class="tags">${tags.map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div>` : ''}
+          <p class="stay-price">${p.price ? `<span class="price">${esc(p.price)}</span>` : ''}${ratingTxt ? `<span class="rating">${esc(ratingTxt)}</span>` : ''}</p>
+        </div>
+      </div>
+      <div class="actions">${(s.buttons || []).map(btnHTML).join('')}</div>
     </article>`;
 }
 
-function matchesStay(s, raw){
-  const q = norm(raw);
-  if (!q) return true;
-  const num = stayNum(s);
-  const hay = norm([`#${num}`, num, s.name, s.region, s.sub, ...(s.aliases || [])].filter(Boolean).join(' '));
-  return q.split(/\s+/).every(tok => {
-    // "#01", "01", "1" 모두 같은 번호(#01)로 매칭
-    if (/^#?\d+$/.test(tok) && parseInt(tok.replace(/^#/, ''), 10) === parseInt(num, 10)) return true;
-    const t = tok.replace(/^#/, '');
-    return hay.includes(tok) || hay.includes(t);
-  });
+function eSimCard(e){
+  return `
+    <section class="esim" aria-label="eSIM">
+      <div class="t">
+        <h2>${esc(e.name)}</h2>
+        <p>${esc(e.sub)}</p>
+      </div>
+      <a class="go" href="${esc(e.href)}" ${EXT}>${esc(e.label)}${ICONS.arrow}</a>
+    </section>`;
 }
+
+/* 지역 탭: 데이터에 있는 지역을 등장 순서대로 */
+const REGIONS = ['전체', ...Array.from(new Set(LINKS.stays.map(s => s.region).filter(Boolean)))];
 
 document.getElementById('app').innerHTML = `
   ${eSimCard(LINKS.eSIM)}
-  <section class="sec-label" aria-hidden="true"><span class="dot"></span><h2>숙소</h2></section>
-  <div class="search-field">
-    <span class="ico" aria-hidden="true">${ICONS.search}</span>
-    <input id="stay-search" type="search" inputmode="search" enterkeyhint="search"
-           autocomplete="off" spellcheck="false"
-           placeholder="번호·이름 검색 (예: 01, 유후모미지)" aria-label="숙소 검색">
-    <button id="stay-search-clear" type="button" class="clear-btn" aria-label="검색어 지우기" hidden>${ICONS.close}</button>
+  <div class="filterbar" id="filterbar">
+    <div class="tabs" role="group" aria-label="지역 선택">
+      ${REGIONS.map((r, i) => `<button type="button" class="tab" data-region="${esc(r)}" aria-pressed="${i === 0 ? 'true' : 'false'}">${esc(r)}</button>`).join('')}
+    </div>
+    <div class="search">
+      <span class="ico" aria-hidden="true">${ICONS.search}</span>
+      <input id="stay-search" type="search" inputmode="search" enterkeyhint="search"
+             autocomplete="off" spellcheck="false"
+             placeholder="숙소명·지역·키워드 검색 (예: 노천탕, 유후인)" aria-label="숙소 검색">
+      <button id="stay-search-clear" type="button" class="clear" aria-label="검색어 지우기" hidden>${ICONS.close}</button>
+    </div>
+  </div>
+  <div class="list-head">
+    <h2 class="list-title" id="list-title">전체 숙소</h2>
+    <span class="list-count" id="list-count" aria-live="polite"></span>
   </div>
   <div id="stays-list"></div>
   <div id="empty-state" class="empty" hidden>
@@ -685,25 +632,41 @@ document.getElementById('app').innerHTML = `
     <button id="stay-reset" type="button" class="reset">초기화</button>
   </div>`;
 
+const tabsEl = Array.from(document.querySelectorAll('.tab'));
 const searchEl = document.getElementById('stay-search');
-const clearEl  = document.getElementById('stay-search-clear');
-const listEl   = document.getElementById('stays-list');
-const emptyEl  = document.getElementById('empty-state');
-const resetEl  = document.getElementById('stay-reset');
+const clearEl = document.getElementById('stay-search-clear');
+const listEl = document.getElementById('stays-list');
+const emptyEl = document.getElementById('empty-state');
+const resetEl = document.getElementById('stay-reset');
+const titleEl = document.getElementById('list-title');
+const countEl = document.getElementById('list-count');
 
-const state = { query: '' };
+const state = { query: '', region: '전체' };
 
 function renderStays(){
-  const found = LINKS.stays.filter(s => matchesStay(s, state.query));
+  const found = LINKS.stays.filter(s =>
+    (state.region === '전체' || s.region === state.region) && matchesStay(s, state.query)
+  );
   listEl.innerHTML = found.map(stayCard).join('');
   listEl.hidden = found.length === 0;
   emptyEl.hidden = found.length > 0;
+  titleEl.textContent = state.region === '전체' ? '전체 숙소' : `${state.region} 숙소`;
+  countEl.textContent = `${found.length}곳`;
+  tabsEl.forEach(t => t.setAttribute('aria-pressed', String(t.dataset.region === state.region)));
 }
+
+tabsEl.forEach(t => t.addEventListener('click', () => {
+  state.region = t.dataset.region;
+  renderStays();
+}));
 
 searchEl.addEventListener('input', () => {
   state.query = searchEl.value;
   clearEl.hidden = searchEl.value.length === 0;
   renderStays();
+});
+searchEl.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && searchEl.value) { searchEl.value = ''; state.query = ''; clearEl.hidden = true; renderStays(); }
 });
 clearEl.addEventListener('click', () => {
   searchEl.value = '';
@@ -715,6 +678,7 @@ clearEl.addEventListener('click', () => {
 resetEl.addEventListener('click', () => {
   searchEl.value = '';
   state.query = '';
+  state.region = '전체';
   clearEl.hidden = true;
   renderStays();
 });
