@@ -66,12 +66,16 @@
   .notice p.ai-note{margin-top:3px;font-size:10.5px;color:#8a8d94}
 
   /* ---------- eSIM featured ---------- */
-  .esim{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:18px;padding:13px 14px 13px 16px;border-radius:18px;background:#f6f6f4}
-  .esim .t{min-width:0}
-  .esim h2{font-size:13.5px;font-weight:800;letter-spacing:-.01em;line-height:1.35}
+  .esim{display:flex;flex-direction:column;gap:12px;margin-top:18px;padding:13px;border-radius:18px;background:#f6f6f4}
+  .esim-top{display:flex;align-items:center;gap:12px}
+  .esim-thumb{position:relative;flex:0 0 auto;width:80px;height:80px;border-radius:14px;overflow:hidden;background:#e9e6df}
+  .esim-thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+  .esim .t{min-width:0;flex:1}
+  .esim h2{font-size:14px;font-weight:800;letter-spacing:-.01em;line-height:1.35}
   .esim p{margin-top:2px;font-size:11.5px;color:var(--ink-2);font-weight:500}
-  .esim a.go{flex:none;display:inline-flex;align-items:center;gap:4px;padding:9px 13px;border-radius:999px;background:#111213;color:#fff;font-size:12px;font-weight:700;letter-spacing:-.01em}
-  .esim a.go svg{width:12px;height:12px;display:block}
+  .esim a.go{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 12px 11px 14px;border-radius:12px;background:#111213;color:#fff;font-size:13px;font-weight:800;letter-spacing:-.015em}
+  .esim a.go .arrow{flex:none;width:24px;height:24px;border-radius:50%;background:rgba(255,255,255,.16);display:flex;align-items:center;justify-content:center}
+  .esim a.go .arrow svg{width:12px;height:12px;display:block}
 
   /* ---------- Sticky filter bar ---------- */
   .filterbar{position:sticky;top:0;z-index:20;margin:0 -16px;padding:10px 16px 10px;background:rgba(255,255,255,.95);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
@@ -104,7 +108,7 @@
   .thumb svg{width:24px;height:24px;color:var(--tile-ink);display:block}
   .thumb .cap{font-size:8.5px;font-weight:600;letter-spacing:-.02em;color:#b4ad9f}
   .thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#e9e6df;padding:0}
-  .thumb .ai-badge{position:absolute;right:4px;bottom:4px;z-index:1;padding:1px 4px;border-radius:4px;background:rgba(17,18,19,.62);color:#fff;font-size:8px;font-weight:800;letter-spacing:.05em;line-height:1.35;pointer-events:none}
+  .thumb .ai-badge,.esim-thumb .ai-badge{position:absolute;right:4px;bottom:4px;z-index:1;padding:1px 4px;border-radius:4px;background:rgba(17,18,19,.62);color:#fff;font-size:8px;font-weight:800;letter-spacing:.05em;line-height:1.35;pointer-events:none}
   .stay-info{flex:1;min-width:0}
   .stay-meta{display:flex;align-items:center;gap:5px;font-size:11px;font-weight:600;color:var(--ink-3);letter-spacing:0;line-height:1.3}
   .stay-meta .num{color:var(--ink);font-weight:800;letter-spacing:.01em}
@@ -159,7 +163,7 @@
     <p class="lede">유후인·삿포로·후쿠오카·교토의 료칸과 온천 숙소를 구석구석 골라 담았어요</p>
     <div class="notice">
       <p><span class="ad">AD</span>이 페이지의 제휴 링크는 마이리얼트립 마케팅 파트너 활동의 일환으로, 예약·구매 시 일정액의 수수료를 제공받습니다.</p>
-      <p class="ai-note">썸네일은 AI 연출 이미지 · 실제 숙소 사진 아님 (예약 페이지에서 확인)</p>
+      <p class="ai-note">※ 숙소 썸네일은 실제 숙소 이미지를 참고해 AI로 구현한 이미지입니다(실제 숙소 사진 아님). eSIM 썸네일도 AI 연출 이미지 · 실제 숙소 사진은 예약 페이지에서 확인하세요.</p>
     </div>
   </header>
 
@@ -167,7 +171,7 @@
 
   <footer>
     <a class="insta" href="https://www.instagram.com/guseok_stay/" target="_blank" rel="noopener noreferrer">@guseok_stay 인스타그램</a>
-    <p>이 페이지의 제휴 링크는 마이리얼트립 마케팅 파트너 활동의 일환으로, 예약·구매 시 일정액의 수수료를 제공받습니다.<br>썸네일은 AI 연출 이미지 · 실제 숙소 사진 아님 (예약 페이지에서 확인)</p>
+    <p>이 페이지의 제휴 링크는 마이리얼트립 마케팅 파트너 활동의 일환으로, 예약·구매 시 일정액의 수수료를 제공받습니다.<br>※ 숙소 썸네일은 실제 숙소 이미지를 참고해 AI로 구현한 이미지입니다. eSIM 썸네일도 AI 연출 이미지이며, 실제 숙소 사진은 예약 페이지에서 확인하세요.</p>
   </footer>
 </div>
 
@@ -175,14 +179,15 @@
 /* ==================================================================
    LINKS — 기존 페이지(yukino-89.github.io/guseok-stay)의 데이터를 그대로 옮겼습니다.
    값(숙소명·번호·지역·부제·버튼 라벨/메타/링크)은 수정하지 않았습니다.
-   썸네일은 AI 연출 이미지(실제 숙소 사진 아님, thumbs/stay-01~19.jpg)입니다 — 각 카드 모서리에 AI 배지와 상·하단 안내 문구를 표시합니다.
+   썸네일은 AI 연출 이미지(실제 숙소 사진 아님, thumbs/stay-01~19.jpg · eSIM은 thumbs/esim.jpg)입니다 — 각 카드 모서리에 AI 배지와 상·하단 안내 문구를 표시합니다.
 ================================================================== */
 const LINKS = {
   eSIM: {
     name: "마이심 일본 eSIM",
     sub: "1일 150원부터 · 50% 특가",
     label: "특가 보러 가기",
-    href: "https://myrealt.rip/1JrO601"
+    href: "https://myrealt.rip/1JrO601",
+    img: "thumbs/esim.jpg"
   },
   stays: [
     {
@@ -595,13 +600,17 @@ function stayCard(s){
 }
 
 function eSimCard(e){
+  const img = (e.img || '').trim();
   return `
     <section class="esim" aria-label="eSIM">
-      <div class="t">
-        <h2>${esc(e.name)}</h2>
-        <p>${esc(e.sub)}</p>
+      <div class="esim-top">
+        <div class="esim-thumb">${img ? `<img src="${esc(img)}" alt="${esc(e.name)} AI 연출 이미지" loading="eager" decoding="async" referrerpolicy="no-referrer"><span class="ai-badge" aria-hidden="true">AI</span>` : ''}</div>
+        <div class="t">
+          <h2>${esc(e.name)}</h2>
+          <p>${esc(e.sub)}</p>
+        </div>
       </div>
-      <a class="go" href="${esc(e.href)}" ${EXT}>${esc(e.label)}${ICONS.arrow}</a>
+      <a class="go" href="${esc(e.href)}" ${EXT}><span>${esc(e.label)}</span><span class="arrow" aria-hidden="true">${ICONS.arrow}</span></a>
     </section>`;
 }
 
